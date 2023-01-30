@@ -1,4 +1,10 @@
-Found issues with IRIDA currently:
+## Eslint Set-Up
+1. [AirBnB JavsScript Style Guide](https://github.com/airbnb/javascript)
+1. [AirBnB TypeScript Eslint](https://github.com/iamturns/eslint-config-airbnb-typescript)
+1. [TypeScript Eslint Recommended](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/eslint-plugin/src/configs/eslint-recommended.ts)
+1. [Prettier](https://github.com/prettier/eslint-config-prettier)
+
+### Common issues caught by our linting setup:
 
 | Adopt  | Error | Meaning | Reference
 -- | -- | -- | --
